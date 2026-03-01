@@ -1,0 +1,7 @@
+[
+  { "key": "door_enter", "value": "Enter" },
+  { "key": "door_exit", "value": "Exit" },
+  { "key": "mushroom_name", "value": "Fly agaric" },
+  { "key": "mushroom_action", "value": "Cut" },
+  { "key": "need_knife", "value": "Need a knife" }
+]

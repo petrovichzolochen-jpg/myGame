@@ -1,0 +1,6 @@
+{
+  "entries": [
+    { "key": "door_name", "value": "Дверь" },
+    { "key": "door_enter", "value": "Войти" }
+  ]
+}

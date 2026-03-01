@@ -1,0 +1,50 @@
+{
+  "dialogId": "npc_greeting",
+  "startNode": "node_1",
+  "nodes": [
+    {
+      "nodeId": "node_1",
+      "speakerKey": "npc_name",
+      "textKey": "greeting_text",
+      "portrait": "npc_neutral",
+      "largeSprite": "npc_standing",
+      "largeSpritePos": "center",
+      "responses": [
+        {
+          "textKey": "response_ask_name",
+          "nextNode": "node_2",
+          "conditions": [],
+          "actions": []
+        },
+        {
+          "textKey": "response_bye",
+          "nextNode": null,
+          "conditions": [],
+          "actions": [
+            { "type": "end_dialog" }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "node_2",
+      "speakerKey": "npc_name",
+      "textKey": "introduce_text",
+      "portrait": "npc_smile",
+      "largeSprite": "npc_handsup",
+      "largeSpritePos": "center",
+      "responses": [
+        {
+          "textKey": "response_quest",
+          "nextNode": null,
+          "conditions": [
+            { "type": "quest_not_started", "questId": "find_cat" }
+          ],
+          "actions": [
+            { "type": "start_quest", "questId": "find_cat" }
+          ]
+        }
+      ]
+    }
+  ]
+}
