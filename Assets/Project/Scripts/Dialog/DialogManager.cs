@@ -15,6 +15,22 @@ private Dictionary<string, DialogData> loadedDialogs = new Dictionary<string, Di
     private DialogNode currentNode;
     private string currentDialogId;
 
+    private QuestManager questManager;
+
+    // Текущие данные диалога и узла
+    private DialogData currentDialogData;
+    private DialogNodeData currentNodeData;
+    private NpcData currentNpcData; 
+
+     private void Start()
+    {
+        // Находим QuestManager в сцене (или можно назначить через инспектор)
+        questManager = FindObjectOfType<QuestManager>();
+        if (questManager == null)
+            Debug.LogError("QuestManager не найден в сцене!");
+    }
+
+
     void Awake()
     {
         if (Instance == null)
